@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - GameOverCollider
+  - Platform
+  - DropPlatformWall
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 2893335393
+    locked: 0
+  - name: Collectables
+    uniqueID: 921081739
+    locked: 0
+  - name: Players
+    uniqueID: 36872799
+    locked: 0
+  - name: Platforms
+    uniqueID: 2370290453
+    locked: 0
+  - name: Walls
+    uniqueID: 2631959281
+    locked: 0
+  m_RenderingLayers:
+  - Default
